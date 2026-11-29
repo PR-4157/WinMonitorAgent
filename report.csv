@@ -182,3 +182,133 @@ timestamp,serverity,type,detail,pid,path
 2026-11-17 05:50:45,HIGH,New service detected,WpnUserService_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
 2026-11-17 05:50:45,HIGH,New service detected,cbdhsvc_71f048,,C:\WINDOWS\system32\svchost.exe -k ClipboardSvcGroup -p
 2026-11-17 05:50:45,HIGH,New service detected,webthreatdefusersvc_71f048,,C:\WINDOWS\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+2026-11-19 04:54:47,HIGH,New service detected,AarSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k AarSvcGroup -p
+2026-11-19 04:54:47,HIGH,New service detected,BcastDVRUserService_71f048,,C:\WINDOWS\system32\svchost.exe -k BcastDVRUserService
+2026-11-19 04:54:47,HIGH,New service detected,BluetoothUserService_71f048,,C:\WINDOWS\system32\svchost.exe -k BthAppGroup -p
+2026-11-19 04:54:47,HIGH,New service detected,CDPUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 04:54:47,HIGH,New service detected,CaptureService_71f048,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-19 04:54:47,HIGH,New service detected,CloudBackupRestoreSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 04:54:47,HIGH,New service detected,ConsentUxUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-19 04:54:47,HIGH,New service detected,CredentialEnrollmentManagerUserSvc_71f048,,C:\WINDOWS\system32\CredentialEnrollmentManager.exe
+2026-11-19 04:54:47,HIGH,New service detected,DeviceAssociationBrokerSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow -p
+2026-11-19 04:54:47,HIGH,New service detected,DevicePickerUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-19 04:54:47,HIGH,New service detected,DevicesFlowUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-19 04:54:47,HIGH,New service detected,IsoSessionCore,,C:\WINDOWS\system32\svchost.exe -k IsoSessionCore -p
+2026-11-19 04:54:47,HIGH,New service detected,MessagingService_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 04:54:47,HIGH,New service detected,NPSMSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-19 04:54:47,HIGH,New service detected,OneSyncSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 04:54:47,HIGH,New service detected,P9RdrService_71f048,,C:\WINDOWS\system32\svchost.exe -k P9RdrService -p
+2026-11-19 04:54:47,HIGH,New service detected,PenService_71f048,,C:\WINDOWS\system32\svchost.exe -k PenService
+2026-11-19 04:54:47,HIGH,New service detected,PimIndexMaintenanceSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 04:54:47,HIGH,New service detected,PlutonQcService,,C:\WINDOWS\system32\PlutonQcService.exe
+2026-11-19 04:54:47,HIGH,New service detected,PrintWorkflowUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k PrintWorkflow
+2026-11-19 04:54:47,HIGH,New service detected,UdkUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UdkSvcGroup
+2026-11-19 04:54:47,HIGH,New service detected,UnistoreSvc_71f048,,C:\WINDOWS\System32\svchost.exe -k UnistackSvcGroup
+2026-11-19 04:54:47,HIGH,New service detected,UserDataSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 04:54:47,HIGH,New service detected,WpnUserService_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 04:54:47,HIGH,New service detected,cbdhsvc_71f048,,C:\WINDOWS\system32\svchost.exe -k ClipboardSvcGroup -p
+2026-11-19 04:54:47,HIGH,New service detected,webthreatdefusersvc_71f048,,C:\WINDOWS\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+2026-11-19 05:24:29,HIGH,New service detected,AarSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k AarSvcGroup -p
+2026-11-19 05:24:29,HIGH,New service detected,BcastDVRUserService_71f048,,C:\WINDOWS\system32\svchost.exe -k BcastDVRUserService
+2026-11-19 05:24:29,HIGH,New service detected,BluetoothUserService_71f048,,C:\WINDOWS\system32\svchost.exe -k BthAppGroup -p
+2026-11-19 05:24:29,HIGH,New service detected,CDPUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 05:24:29,HIGH,New service detected,CaptureService_71f048,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-19 05:24:29,HIGH,New service detected,CloudBackupRestoreSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 05:24:29,HIGH,New service detected,ConsentUxUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-19 05:24:29,HIGH,New service detected,CredentialEnrollmentManagerUserSvc_71f048,,C:\WINDOWS\system32\CredentialEnrollmentManager.exe
+2026-11-19 05:24:29,HIGH,New service detected,DeviceAssociationBrokerSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow -p
+2026-11-19 05:24:29,HIGH,New service detected,DevicePickerUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-19 05:24:29,HIGH,New service detected,DevicesFlowUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-19 05:24:29,HIGH,New service detected,IsoSessionCore,,C:\WINDOWS\system32\svchost.exe -k IsoSessionCore -p
+2026-11-19 05:24:29,HIGH,New service detected,MessagingService_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 05:24:29,HIGH,New service detected,NPSMSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-19 05:24:29,HIGH,New service detected,OneSyncSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 05:24:29,HIGH,New service detected,P9RdrService_71f048,,C:\WINDOWS\system32\svchost.exe -k P9RdrService -p
+2026-11-19 05:24:29,HIGH,New service detected,PenService_71f048,,C:\WINDOWS\system32\svchost.exe -k PenService
+2026-11-19 05:24:29,HIGH,New service detected,PimIndexMaintenanceSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 05:24:29,HIGH,New service detected,PlutonQcService,,C:\WINDOWS\system32\PlutonQcService.exe
+2026-11-19 05:24:29,HIGH,New service detected,PrintWorkflowUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k PrintWorkflow
+2026-11-19 05:24:29,HIGH,New service detected,UdkUserSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UdkSvcGroup
+2026-11-19 05:24:29,HIGH,New service detected,UnistoreSvc_71f048,,C:\WINDOWS\System32\svchost.exe -k UnistackSvcGroup
+2026-11-19 05:24:29,HIGH,New service detected,UserDataSvc_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 05:24:29,HIGH,New service detected,WpnUserService_71f048,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-19 05:24:29,HIGH,New service detected,cbdhsvc_71f048,,C:\WINDOWS\system32\svchost.exe -k ClipboardSvcGroup -p
+2026-11-19 05:24:29,HIGH,New service detected,webthreatdefusersvc_71f048,,C:\WINDOWS\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+2026-11-20 17:47:03,HIGH,New service detected,AarSvc_59407,,C:\WINDOWS\system32\svchost.exe -k AarSvcGroup -p
+2026-11-20 17:47:03,HIGH,New service detected,BcastDVRUserService_59407,,C:\WINDOWS\system32\svchost.exe -k BcastDVRUserService
+2026-11-20 17:47:03,HIGH,New service detected,BluetoothUserService_59407,,C:\WINDOWS\system32\svchost.exe -k BthAppGroup -p
+2026-11-20 17:47:03,HIGH,New service detected,CDPUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-20 17:47:03,HIGH,New service detected,CaptureService_59407,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-20 17:47:03,HIGH,New service detected,CloudBackupRestoreSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-20 17:47:03,HIGH,New service detected,ConsentUxUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-20 17:47:03,HIGH,New service detected,CredentialEnrollmentManagerUserSvc_59407,,C:\WINDOWS\system32\CredentialEnrollmentManager.exe
+2026-11-20 17:47:03,HIGH,New service detected,DeviceAssociationBrokerSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow -p
+2026-11-20 17:47:03,HIGH,New service detected,DevicePickerUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-20 17:47:03,HIGH,New service detected,DevicesFlowUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-20 17:47:03,HIGH,New service detected,IsoSessionCore,,C:\WINDOWS\system32\svchost.exe -k IsoSessionCore -p
+2026-11-20 17:47:03,HIGH,New service detected,MessagingService_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-20 17:47:03,HIGH,New service detected,NPSMSvc_59407,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-20 17:47:03,HIGH,New service detected,OneSyncSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-20 17:47:03,HIGH,New service detected,P9RdrService_59407,,C:\WINDOWS\system32\svchost.exe -k P9RdrService -p
+2026-11-20 17:47:03,HIGH,New service detected,PenService_59407,,C:\WINDOWS\system32\svchost.exe -k PenService
+2026-11-20 17:47:03,HIGH,New service detected,PimIndexMaintenanceSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-20 17:47:03,HIGH,New service detected,PlutonQcService,,C:\WINDOWS\system32\PlutonQcService.exe
+2026-11-20 17:47:03,HIGH,New service detected,PrintWorkflowUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k PrintWorkflow
+2026-11-20 17:47:03,HIGH,New service detected,UdkUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UdkSvcGroup
+2026-11-20 17:47:03,HIGH,New service detected,UnistoreSvc_59407,,C:\WINDOWS\System32\svchost.exe -k UnistackSvcGroup
+2026-11-20 17:47:03,HIGH,New service detected,UserDataSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-20 17:47:03,HIGH,New service detected,WpnUserService_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-20 17:47:03,HIGH,New service detected,cbdhsvc_59407,,C:\WINDOWS\system32\svchost.exe -k ClipboardSvcGroup -p
+2026-11-20 17:47:03,HIGH,New service detected,webthreatdefusersvc_59407,,C:\WINDOWS\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+2026-11-21 18:39:51,HIGH,New service detected,AarSvc_59407,,C:\WINDOWS\system32\svchost.exe -k AarSvcGroup -p
+2026-11-21 18:39:51,HIGH,New service detected,BcastDVRUserService_59407,,C:\WINDOWS\system32\svchost.exe -k BcastDVRUserService
+2026-11-21 18:39:51,HIGH,New service detected,BluetoothUserService_59407,,C:\WINDOWS\system32\svchost.exe -k BthAppGroup -p
+2026-11-21 18:39:51,HIGH,New service detected,CDPUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:39:51,HIGH,New service detected,CaptureService_59407,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-21 18:39:51,HIGH,New service detected,CloudBackupRestoreSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:39:51,HIGH,New service detected,ConsentUxUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-21 18:39:51,HIGH,New service detected,CredentialEnrollmentManagerUserSvc_59407,,C:\WINDOWS\system32\CredentialEnrollmentManager.exe
+2026-11-21 18:39:51,HIGH,New service detected,DeviceAssociationBrokerSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow -p
+2026-11-21 18:39:51,HIGH,New service detected,DevicePickerUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-21 18:39:51,HIGH,New service detected,DevicesFlowUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-21 18:39:51,HIGH,New service detected,IsoSessionCore,,C:\WINDOWS\system32\svchost.exe -k IsoSessionCore -p
+2026-11-21 18:39:51,HIGH,New service detected,MessagingService_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:39:51,HIGH,New service detected,NPSMSvc_59407,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-21 18:39:51,HIGH,New service detected,OneSyncSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:39:51,HIGH,New service detected,P9RdrService_59407,,C:\WINDOWS\system32\svchost.exe -k P9RdrService -p
+2026-11-21 18:39:51,HIGH,New service detected,PenService_59407,,C:\WINDOWS\system32\svchost.exe -k PenService
+2026-11-21 18:39:51,HIGH,New service detected,PimIndexMaintenanceSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:39:51,HIGH,New service detected,PlutonQcService,,C:\WINDOWS\system32\PlutonQcService.exe
+2026-11-21 18:39:51,HIGH,New service detected,PrintWorkflowUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k PrintWorkflow
+2026-11-21 18:39:51,HIGH,New service detected,UdkUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UdkSvcGroup
+2026-11-21 18:39:51,HIGH,New service detected,UnistoreSvc_59407,,C:\WINDOWS\System32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:39:51,HIGH,New service detected,UserDataSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:39:51,HIGH,New service detected,WpnUserService_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:39:51,HIGH,New service detected,cbdhsvc_59407,,C:\WINDOWS\system32\svchost.exe -k ClipboardSvcGroup -p
+2026-11-21 18:39:51,HIGH,New service detected,webthreatdefusersvc_59407,,C:\WINDOWS\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+2026-11-21 18:40:36,HIGH,New service detected,AarSvc_59407,,C:\WINDOWS\system32\svchost.exe -k AarSvcGroup -p
+2026-11-21 18:40:36,HIGH,New service detected,BcastDVRUserService_59407,,C:\WINDOWS\system32\svchost.exe -k BcastDVRUserService
+2026-11-21 18:40:36,HIGH,New service detected,BluetoothUserService_59407,,C:\WINDOWS\system32\svchost.exe -k BthAppGroup -p
+2026-11-21 18:40:36,HIGH,New service detected,CDPUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:40:36,HIGH,New service detected,CaptureService_59407,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-21 18:40:36,HIGH,New service detected,CloudBackupRestoreSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:40:36,HIGH,New service detected,ConsentUxUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-21 18:40:36,HIGH,New service detected,CredentialEnrollmentManagerUserSvc_59407,,C:\WINDOWS\system32\CredentialEnrollmentManager.exe
+2026-11-21 18:40:36,HIGH,New service detected,DeviceAssociationBrokerSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow -p
+2026-11-21 18:40:36,HIGH,New service detected,DevicePickerUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-21 18:40:36,HIGH,New service detected,DevicesFlowUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k DevicesFlow
+2026-11-21 18:40:36,HIGH,New service detected,IsoSessionCore,,C:\WINDOWS\system32\svchost.exe -k IsoSessionCore -p
+2026-11-21 18:40:36,HIGH,New service detected,MessagingService_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:40:36,HIGH,New service detected,NPSMSvc_59407,,C:\WINDOWS\system32\svchost.exe -k LocalService -p
+2026-11-21 18:40:36,HIGH,New service detected,OneSyncSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:40:36,HIGH,New service detected,P9RdrService_59407,,C:\WINDOWS\system32\svchost.exe -k P9RdrService -p
+2026-11-21 18:40:36,HIGH,New service detected,PenService_59407,,C:\WINDOWS\system32\svchost.exe -k PenService
+2026-11-21 18:40:36,HIGH,New service detected,PimIndexMaintenanceSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:40:36,HIGH,New service detected,PlutonQcService,,C:\WINDOWS\system32\PlutonQcService.exe
+2026-11-21 18:40:36,HIGH,New service detected,PrintWorkflowUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k PrintWorkflow
+2026-11-21 18:40:36,HIGH,New service detected,UdkUserSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UdkSvcGroup
+2026-11-21 18:40:36,HIGH,New service detected,UnistoreSvc_59407,,C:\WINDOWS\System32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:40:36,HIGH,New service detected,UserDataSvc_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:40:36,HIGH,New service detected,WpnUserService_59407,,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup
+2026-11-21 18:40:36,HIGH,New service detected,cbdhsvc_59407,,C:\WINDOWS\system32\svchost.exe -k ClipboardSvcGroup -p
+2026-11-21 18:40:36,HIGH,New service detected,webthreatdefusersvc_59407,,C:\WINDOWS\system32\svchost.exe -k LocalSystemNetworkRestricted -p

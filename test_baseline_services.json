@@ -1,0 +1,14 @@
+[
+    {
+        "name": "BITS",
+        "status": "running"
+    },
+    {
+        "name": "DHCP",
+        "status": "running"
+    },
+    {
+        "name": "WindowsAudio",
+        "status": "running"
+    }
+]
