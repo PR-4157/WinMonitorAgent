@@ -194,6 +194,7 @@ The agent can generate a CSV report named:
 ''' report.csv '''
 
 The report uses fields such as: 
+
 <img width="449" height="178" alt="Screenshot 2026-12-02 at 8 54 10 PM" src="https://github.com/user-attachments/assets/e0cafa26-02e1-4b6d-84d7-c58ce6ff2a9c" />
 
 The report can be opened in Microsoft Excel or another CSV-compatible application.
